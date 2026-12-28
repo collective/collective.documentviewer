@@ -1,4 +1,4 @@
-from setuptools import setup, find_packages
+from setuptools import find_namespace_packages, setup
 import os
 
 version = '7.0.0.dev0'
@@ -29,8 +29,7 @@ setup(name='collective.documentviewer',
       author_email='vangheem@gmail.com',
       url='https://github.com/collective/collective.documentviewer',
       license='GPL',
-      packages=find_packages(exclude=['ez_setup']),
-      namespace_packages=['collective'],
+      packages=find_namespace_packages(include=['collective.*']),
       include_package_data=True,
       zip_safe=False,
       python_requires='>=3.10',
