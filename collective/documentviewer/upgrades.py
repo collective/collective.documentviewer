@@ -117,3 +117,7 @@ def upgrade_to_1_2(context):
 
 def upgrade_to_1_4(context):
     context.runImportStepFromProfile(default_profile, 'actions')
+
+
+def upgrade_to_1401(context):
+    context.runImportStepFromProfile(default_profile, 'plone.app.registry')
