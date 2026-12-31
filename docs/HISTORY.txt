@@ -1,11 +1,21 @@
 Changelog
 =========
 
-6.0.4 (unreleased)
+7.0.0 (unreleased)
 ------------------
 
-- Nothing changed yet.
-
+- Plone 6.1 support
+  [boulch, laulaz, gotcha]
+- Improved javascript
+  [sgeulette]
+- Use native namespaces (PEP 420). zc.buildout 6.1 (Plone 6.2) fails on the old
+  style ``collective`` namespace of a development checkout.
+  [jladage]
+- Load the viewer CSS and JavaScript only on the document viewer, not on every
+  page: the bundles get an expression that checks for the ``documentviewer``
+  bundle the view adds to the request.
+  Upgrade step to profile version 1401.
+  [jladage]
 
 6.0.3 (2023-05-17)
 ------------------
